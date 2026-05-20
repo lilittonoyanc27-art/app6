@@ -1,0 +1,8 @@
+{
+  "name": "Pedro: Reflexive Verbs (Arm-Esp)",
+  "description": "Իսպաներենի անդրադարձ բայերի ուսուցողական խաղ (Sentar/Sentarse, Lavar/Lavarse, Levantar/Levantarse) հայերեն բացատրություններով:",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
